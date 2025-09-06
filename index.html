@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="weather-app">
+        <button id="theme-toggle" aria-label="Toggle dark mode">🌓</button>
+        <header>
+            <h1>Weather Forecast</h1>
+        </header>
+        <main>
+            <div class="search">
+                <label for="city-input">Enter city name</label>
+                <input type="text" id="city-input" placeholder="E.g., London">
+                <button id="search-btn" aria-label="Search weather">Search</button>
+            </div>
+            
+            <!-- Loading state INSIDE weather-data container -->
+            <div class="weather-data" role="status">
+                <p class="loading">Loading...</p>
+                <h2 class="city">City Name</h2>
+                <p class="temp">34°C</p>
+                <p class="description">Sunny</p>
+                <div class="details">
+                    <p>Humidity: 60%</p>
+                    <p>Wind: 5 km/h</p>
+                </div>
+            </div>
+            
+            <div class="forecast-container">
+                <h3>5-Day Forecast</h3>
+                <div class="forecast-items"></div>
+            </div>
+        </main>
+        <footer>
+            <p>Powered by OpenWeatherMap</p>
+        </footer>
+    </div>
+    <script src="script.js" defer></script>
+</body>
+</html>
